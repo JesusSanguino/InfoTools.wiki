@@ -131,5 +131,5 @@ Hasta ahora no habíamos asignado tareas a realizar, despues de ir a tutoría co
 
 -	Modificación pagina web----> Se encargaran Javier Ruiz y Jesús Sanguino.
 
-
+Enlace al acta de la reunion--->https://drive.google.com/open?id=1FyHzXtgZSwwiXkZoETI0P2pTinLrQiR3snLKOKX141Q
 
