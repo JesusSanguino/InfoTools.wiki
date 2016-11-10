@@ -150,6 +150,27 @@ Enlace al acta de la reunion--->https://drive.google.com/open?id=1FyHzXtgZSwwiXk
 
 1) Se ha realizado la nueva planificación del proyecto (tarea hecha por Jesús Miguel Sanguino tal y como se acordó en la reunión del día 5/11/2016),La nueva planificación se encuentra en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfAR2F0ZTZSTWJtc2M
 
+2) El diagrama de clases de diseño y la implementación de la clase login no se ha realizado debido a que a los encargados de esta tarea (Carlos Sobrino y Javier Martin) tuvieron problemas con ldap y este será un tema tratado en esta reunión.
+
+3) La modificación de la pagina web se ha hecho correctamente ( tarea encargada y realizada por Javier Ruíz y Jesús Sanguino)
+
 **Decisiones Tomadas:**
+
+1) Nos hemos retractado en nuestra decisión de crear el login, debido a su complicación ya que no fuimos capaces de encontrar un servidor ldap gratuito.
+
+2) Como consecuencia del punto numero 1, vamos hacer una nueva planificación.
+
+**Reparto de Tareas**
+
+-   Nueva planificación de nuestro proyecto ---> Se encargará Jesús Sanguino
+
+
+-	Diagrama de clases de análisis de "crear Expediente"---->Se encargará Javier Martín y Jesús Miguel Sanguino.
+
+-	Diagrama de clases de diseño de "crear Expediente"-------->Se encargará Carlos Sobrino y Javier Ruíz.
+
+-	Modificación pagina web----> Se encargaran Javier Ruiz.
+
+
 
 
