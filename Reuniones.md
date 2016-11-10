@@ -117,3 +117,17 @@ Hasta ahora no habíamos asignado tareas a realizar, despues de ir a tutoría co
 1) Hemos decidido modificar la planificación de nuestro proyecto debido a un aplazamiento en la entrega, Esta será una tarea que tiene que realizar Jesús Miguel Sanguino Sánchez para la próxima reunión.
 
 2) El analista ha realizado el diagrama de análisis del login,dicho diagrama se encuentra en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfANGd3T1VaN1FiZU0
+
+3) Como el analista y el jefe de proyecto es la misma persona(Jesús Miguel Sanguino Sánchez) hemos decidido que dicho diagrama está comprobado por todos los miembros del grupo y a todos nos parece correcto.Por esta razón pasamos a realizar diagrama de clases de diseño.
+
+**Reparto de Tareas**
+
+-       Nueva planificacion de nuestro proyecto.-> Se encargará Jesús   Sanguino
+
+-	Diagrama de clases de diseño de login.---->Se encargará Javier Martín
+
+-	Implementación de login-------->Se encargará Carlos Sobrino
+
+-	Modificación pagina web----> Se encargaran Javier Ruiz y Jesús Sanguino.
+
+
