@@ -1,8 +1,14 @@
 
-**Acta de Reunión del dia 28/10/2016**
+**Bienvenido al GitHub de Infotools**
 
-1. Hemos realizado la planificación del proyecto, la cual se puede visualizar con el siguiente enlace: https://drive.google.com/open?id=0BwMcv63X3f2vYlctMzRVR29POXM
+Esta es la wiki de nuestro proyecto, en ella se muestra todo lo relacionado con la práctica de Ingenieria de Software II de la Escuela Superior de Informática (UCLM).
 
-2. Hemos revisado el Análisis de Requisitos, y hemos acordado una modificación de algunos de los requisitos. Seguidamente,        y una vez obtenidos todos ellos hemos realizado una descripción de los mismos.Esta información se puede encontrar:    https://drive.google.com/open?id=1b2XuQLwGfz2xHSwm1A-hx8I4QHuKxcEzcccjfmQ7D_g
+Esta wiki pertenece a los miembros del Grupo G4.01, sus nombres y apellidos son:
 
-Enlace al acta de la reunion--->https://drive.google.com/open?id=1FLrgOVN_QG7YXtLzaublfVMAlxl-kgbc9F8cB4xU_uw
+ - Carlos Sobrino Pérez.
+ 
+ - Javier Ruíz Mora.
+ 
+ - Javier Martin Moreno.
+
+ - Jesús Miguel Sanguino Sánchez.
