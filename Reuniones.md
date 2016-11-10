@@ -1,3 +1,24 @@
+# Acta de Reunion del día 03/10/2016
+
+**Asistentes:**
+
+ Javier Martin Moreno.
+
+ Carlos Sobrino Pérez.
+
+ Javier Ruiz Mora.
+
+ Jesús Miguel Sanguino Sánchez.
+
+ Decisiones Tomadas:
+  1) Primera toma de contacto con la práctica a realizar,nos leimos el enunciado individualmente para realizar el segundo punto.
+2) Exposicion de ideas, después de leernos la práctica, cada miembro del grupo expuso sus conclusiones y sus ideas acerca de la práctica al grupo (Esta exposicion de ideas, se produjo de forma oral en una de las salas de la Biblioteca General,no redactamos ningún documento de las ideas que se nos ocurrieron porque no coincidimos en ninguna ningún miembro del grupo, por ello nos esperamos a la siguiente sesión de prácticas para solucionar las dudas surgidas en esa reuníon).
+3) En dicha reunión nos descargamos el material para trabajar el grupo, principalmente acordamos usar:
+          * SSOO Windows 10.  
+          * Entorno de desarrollo es Eclipse.
+          * Lenguaje de Programación es Java.
+
+
 # Acta de Reunion del día 27/10/2016
 
 **Asistentes:**
