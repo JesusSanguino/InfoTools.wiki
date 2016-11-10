@@ -86,7 +86,7 @@ El acta de reunión se puede encontrar en el siguiente enlace: https://drive.goo
 
  Jesús Miguel Sanguino Sánchez.
 
-** Decisones Tomadas**
+ **Decisiones Tomadas:**
 
 1) Hemos realizado la planificación del proyecto, la cual se puede visualizar con el siguiente enlace: https://drive.google.com/open?id=0BwMcv63X3f2vYlctMzRVR29POXM
 
