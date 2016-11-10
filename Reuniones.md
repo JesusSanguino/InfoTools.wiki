@@ -171,6 +171,8 @@ Enlace al acta de la reunion--->https://drive.google.com/open?id=1FyHzXtgZSwwiXk
 
 -	Modificación pagina web----> Se encargaran Javier Ruiz.
 
+Enlace al acta de la reunion--->https://drive.google.com/open?id=1Sa8pDsICyD-cxsXCZqMZo0xyQiAtnuaBWQhjV3qk2bY
+
 
 
 
