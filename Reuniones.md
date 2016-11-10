@@ -133,3 +133,23 @@ Hasta ahora no habíamos asignado tareas a realizar, despues de ir a tutoría co
 
 Enlace al acta de la reunion--->https://drive.google.com/open?id=1FyHzXtgZSwwiXkZoETI0P2pTinLrQiR3snLKOKX141Q
 
+# **Acta de Reunión del dia 8/11/2016**
+
+**Asistentes:**
+
+ Javier Martin Moreno.
+
+ Carlos Sobrino Pérez.
+
+ Javier Ruiz Mora
+
+ Jesús Miguel Sanguino Sánchez.
+
+ 
+**Revision de los acuerdos Tomados**
+
+1) Se ha realizado la nueva planificación del proyecto (tarea hecha por Jesús Miguel Sanguino tal y como se acordó en la reunión del día 5/11/2016),La nueva planificación se encuentra en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfAR2F0ZTZSTWJtc2M
+
+**Decisiones Tomadas:**
+
+
