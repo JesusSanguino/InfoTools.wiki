@@ -26,6 +26,8 @@
 
 4) Creamos la página WEB.Enlace---> https://sites.google.com/site/iso2tool/
 
+El acta de reunión se puede encontrar en el siguiente enlace: https://drive.google.com/open?id=1VPRWUBEoW3ptLTkQNeAuTd2acYg_Kxo1gZFDTZaUR3g
+
 # Acta de Reunion del día 27/10/2016
 
 **Asistentes:**
