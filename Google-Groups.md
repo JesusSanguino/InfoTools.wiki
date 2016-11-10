@@ -1,0 +1,1 @@
+El enlace de nuestro google groups es: https://groups.google.com/forum/#!forum/infotoolsg4_01
