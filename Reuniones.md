@@ -40,6 +40,8 @@ El acta de reunión se puede encontrar en el siguiente enlace: https://drive.goo
 
  Jesús Miguel Sanguino Sánchez.
 
+ **Decisiones Tomadas:**
+
 # Acta de Reunion del día 27/10/2016
 
 **Asistentes:**
