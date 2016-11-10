@@ -1,5 +1,16 @@
 # Acta de Reunion del día 27/10/2016
- Asistentes:
+** Asistentes:**
+ Javier Martin Moreno.
+ Carlos Sobrino Pérez.
+ Javier Ruiz Mora
+ Jesús Miguel Sanguino Sánchez.
+
+ Desarrollo:
+ 
+ 1) Hemos redactado el enunciado de una forma más sencilla para poder analizarlo de una forma más simple, siempre sin tocar el objetivo final de dicho enunciado para la resolución de la práctica.
+ 2) Hemos estudiado el enunciado de la práctica, identificando así todos los requisitos que hemos considerado oportunos para el funcionamiento del sistema. Una vez elegidos todos los requisitos hemos procedido en seleccionar los requisitos Funcionales. A continuación hemos comenzado con la identificación de los casos de uso y sus correspondientes Actores.
+ 
+Los requisitos funcionales se pueden ver en este documento: 
 
 
 
