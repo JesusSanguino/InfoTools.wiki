@@ -50,7 +50,7 @@ El acta de reunión se puede encontrar en el siguiente enlace: https://drive.goo
 
 Los puntos 2 y 3 esta redactado con detalles en el siguiente documento---->https://drive.google.com/open?id=114udfmRUBasgO5srf4W5_EzyIHiytFFKKv69YhXrngY
 
-El acta de reunión se puede encontrar en el siguiente enlace:
+El acta de reunión se puede encontrar en el siguiente enlace: https://drive.google.com/open?id=1qai87KX3sqdlY5PuchIox9djpcAlZe1D-7JdCQ8wTPk
 
 
 # Acta de Reunion del día 27/10/2016
