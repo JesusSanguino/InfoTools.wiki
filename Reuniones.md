@@ -106,4 +106,10 @@ Enlace al acta de la reunion--->https://drive.google.com/open?id=1FLrgOVN_QG7YXt
 
  Jesús Miguel Sanguino Sánchez.
 
- **Decisiones Tomadas:**
+ 
+**Revision de los acuerdos Tomados**
+
+
+Hasta ahora no habíamos asignado tareas a realizar, despues de ir a tutoría con ismael 31/10/2016 hemos entendido cómo se deben de realizar los actas. A partir de este acta este apartado será  realizado.
+
+**Decisiones Tomadas:**
