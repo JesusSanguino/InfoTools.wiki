@@ -113,3 +113,7 @@ Enlace al acta de la reunion--->https://drive.google.com/open?id=1FLrgOVN_QG7YXt
 Hasta ahora no habíamos asignado tareas a realizar, despues de ir a tutoría con ismael 31/10/2016 hemos entendido cómo se deben de realizar los actas. A partir de este acta este apartado será  realizado.
 
 **Decisiones Tomadas:**
+
+1) Hemos decidido modificar la planificación de nuestro proyecto debido a un aplazamiento en la entrega, Esta será una tarea que tiene que realizar Jesús Miguel Sanguino Sánchez para la próxima reunión.
+
+2) El analista ha realizado el diagrama de análisis del login,dicho diagrama se encuentra en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfANGd3T1VaN1FiZU0
