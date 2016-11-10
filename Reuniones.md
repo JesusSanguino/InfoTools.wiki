@@ -42,6 +42,15 @@ El acta de reunión se puede encontrar en el siguiente enlace: https://drive.goo
 
  **Decisiones Tomadas:**
 
+   1) Se modifica el diseño de la página WEB.
+   
+   2) Decidir y describir la estructura organizativa de la empresa y la infraestructura necesaria
+
+   3) Calcular presupuesto inicial, mensual y anual.
+
+    Los puntos 2 y 3 esta redactado con detalles en el siguiente documento----> https://drive.google.com/open? id=114udfmRUBasgO5srf4W5_EzyIHiytFFKKv69YhXrngY
+
+
 # Acta de Reunion del día 27/10/2016
 
 **Asistentes:**
