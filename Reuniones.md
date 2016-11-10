@@ -1,8 +1,12 @@
 # Acta de Reunion del día 27/10/2016
 ** Asistentes:**
+
  Javier Martin Moreno.
+
  Carlos Sobrino Pérez.
+
  Javier Ruiz Mora
+
  Jesús Miguel Sanguino Sánchez.
 
  Desarrollo:
