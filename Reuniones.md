@@ -10,7 +10,7 @@
 
  Jesús Miguel Sanguino Sánchez.
 
- Decisiones Tomadas:
+ **Decisiones Tomadas:**
 
   1) Primera toma de contacto con la práctica a realizar,nos leimos el enunciado individualmente para realizar el segundo punto.
 
@@ -28,6 +28,18 @@
 
 El acta de reunión se puede encontrar en el siguiente enlace: https://drive.google.com/open?id=1VPRWUBEoW3ptLTkQNeAuTd2acYg_Kxo1gZFDTZaUR3g
 
+# Acta de Reunion del día 14/10/2016
+
+**Asistentes:**
+
+ Javier Martin Moreno.
+
+ Carlos Sobrino Pérez.
+
+ Javier Ruiz Mora
+
+ Jesús Miguel Sanguino Sánchez.
+
 # Acta de Reunion del día 27/10/2016
 
 **Asistentes:**
@@ -40,7 +52,7 @@ El acta de reunión se puede encontrar en el siguiente enlace: https://drive.goo
 
  Jesús Miguel Sanguino Sánchez.
 
- Decisones Tomadas:
+** Decisones Tomadas:**
  
  1) Hemos redactado el enunciado de una forma más sencilla para poder analizarlo de una forma más simple, siempre sin tocar el objetivo final de dicho enunciado para la resolución de la práctica.
  2) Hemos estudiado el enunciado de la práctica, identificando así todos los requisitos que hemos considerado oportunos para el funcionamiento del sistema. Una vez elegidos todos los requisitos hemos procedido en seleccionar los requisitos Funcionales. A continuación hemos comenzado con la identificación de los casos de uso y sus correspondientes Actores.
