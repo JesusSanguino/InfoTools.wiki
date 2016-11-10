@@ -122,7 +122,8 @@ Hasta ahora no habíamos asignado tareas a realizar, despues de ir a tutoría co
 
 **Reparto de Tareas**
 
--   
+-   Diagrama de clases de diseño de login.---->Se encargará Javier Martín
+
 
 -	Diagrama de clases de diseño de login.---->Se encargará Javier Martín
 
