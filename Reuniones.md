@@ -122,7 +122,7 @@ Hasta ahora no habíamos asignado tareas a realizar, despues de ir a tutoría co
 
 **Reparto de Tareas**
 
--       Nueva planificacion de nuestro proyecto.-> Se encargará Jesús   Sanguino
+-      Nueva planificacion de nuestro proyecto.-> Se encargará Jesús   Sanguino
 
 -	Diagrama de clases de diseño de login.---->Se encargará Javier Martín
 
