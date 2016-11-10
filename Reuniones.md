@@ -48,7 +48,7 @@ El acta de reunión se puede encontrar en el siguiente enlace: https://drive.goo
 
    3) Calcular presupuesto inicial, mensual y anual.
 
-Los puntos 2 y 3 esta redactado con detalles en el siguiente documento----> https://drive.google.com/open? id=114udfmRUBasgO5srf4W5_EzyIHiytFFKKv69YhXrngY
+Los puntos 2 y 3 esta redactado con detalles en el siguiente documento---->https://drive.google.com/open?id=114udfmRUBasgO5srf4W5_EzyIHiytFFKKv69YhXrngY
 
 El acta de reunión se puede encontrar en el siguiente enlace:
 
