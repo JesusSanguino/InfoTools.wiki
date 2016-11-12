@@ -174,5 +174,32 @@ Enlace al acta de la reunion--->https://drive.google.com/open?id=1FyHzXtgZSwwiXk
 Enlace al acta de la reunion--->https://drive.google.com/open?id=1Sa8pDsICyD-cxsXCZqMZo0xyQiAtnuaBWQhjV3qk2bY
 
 
+# **Acta de Reunión del día 12/11/2016**
+
+
+Esta reunión ha tenido lugar en casa de Jesús desde las 9 de la mañana hasta las 14 de la tarde, y ha continuado desde las 16 hasta las 19 horas.
+
+**Asistentes:**
+
+Carlos Sobrino Pérez.
+
+Jesús Miguel Sanguino Sánchez.
+
+**Revision de los acuerdos Tomados**
+
+1) Se ha realizado la nueva planificación del proyecto (tarea hecha por Jesús Miguel Sanguino tal y como se acordó en la reunión del día 8/11/2016),La nueva planificación se encuentra en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfAb0RSUHhDeWxIeE0
+
+2) El diagrama de clases de análisis lo hemos dado por válido (se encuentra en el siguiente enlace: https://drive.google.com/file/d/0Bwrf0LKkaXfAM1BURzd4UWN0V3M/view?usp=sharing
+
+ 3)  El diagrama de clases de diseño lo hemos modificado, teniendo el actual diagrama en el siguiente enlace: https://drive.google.com/open?id=0BwMcv63X3f2vQnFfay03Zzg4V0k
+
+ Decisiones Tomadas
+Hemos realizado la implementación del commit 1
+Se ha subido a github el commit 1.
+Reparto de Tareas
+Diagrama de clases de análisis de "Buscar propietarios"---->Se encargará Javier Martín y Jesús Miguel Sanguino.
+Diagrama de clases de diseño de "Buscar propietario"-------->Se encargará Carlos Sobrino y Javier Ruíz.
+
+
 
 
