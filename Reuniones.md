@@ -193,13 +193,19 @@ Jesús Miguel Sanguino Sánchez.
 
  3)  El diagrama de clases de diseño lo hemos modificado, teniendo el actual diagrama en el siguiente enlace: https://drive.google.com/open?id=0BwMcv63X3f2vQnFfay03Zzg4V0k
 
- Decisiones Tomadas
-Hemos realizado la implementación del commit 1
-Se ha subido a github el commit 1.
-Reparto de Tareas
-Diagrama de clases de análisis de "Buscar propietarios"---->Se encargará Javier Martín y Jesús Miguel Sanguino.
-Diagrama de clases de diseño de "Buscar propietario"-------->Se encargará Carlos Sobrino y Javier Ruíz.
+**Decisiones Tomadas:**
 
+1) Hemos realizado la implementación del commit 1.
+
+2) Se ha subido a github el commit 1.
+
+**Reparto de Tareas**
+
+-Diagrama de clases de análisis de "Buscar propietarios"---->Se encargará Javier Martín y Jesús Miguel Sanguino.
+
+-Diagrama de clases de diseño de "Buscar propietario"-------->Se encargará Carlos Sobrino y Javier Ruíz.
+
+Enlace al acta de la reunion--->https://drive.google.com/open?id=1rguSc9PlDBf5H1LtvVRTVzVLhIFLlIVXKrE9toeVfec
 
 
 
