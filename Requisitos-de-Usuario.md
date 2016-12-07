@@ -1,11 +1,11 @@
-#Requisitos Funcionales.
+Los requisitos identificados son los siguientes:
 
-Comprobar el expediente.
-Busca propietario.
-Realizar sanción.
-Verificar si la sanción a sido pagada.
-Actualizar datos de vehículo.
-Controlar radar.
+- Comprobar el expediente.
+- Busca propietario.
+- Realizar sanción.
+- Verificar si la sanción a sido pagada.
+- Actualizar datos.
+- Controlar radar.
 
 **Caso de Uso**.
 
