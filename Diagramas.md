@@ -4,5 +4,5 @@ Iteración 1: Apertura de Expediente
 
 Análisis
 
-![imagen](https://drive.google.com/open?id=0Bwrf0LKkaXfAM1BURzd4UWN0V3M)
+![imagen](https://drive.google.com/file/d/0Bwrf0LKkaXfAM1BURzd4UWN0V3M/view)
 
