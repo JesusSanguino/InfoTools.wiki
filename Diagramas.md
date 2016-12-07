@@ -2,7 +2,7 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 
 Iteración 1: Apertura de Expediente
 
-Análisis
+-  **Análisis**
 
 ![](https://lh5.googleusercontent.com/Id_jFfFiV6AqiJlATNKwaYGqduiXBqv6pJhyHcJeclhOeUcZQuGpoPeCohDRMV1uqiajNEsWp837exE=w1280-h894)
 
