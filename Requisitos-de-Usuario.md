@@ -7,18 +7,19 @@ Los requisitos identificados son los siguientes:
 - Actualizar datos.
 - Controlar radar.
 
-**Caso de Uso**.
+**CASOS DE USO**.
 
 
-ACTORES
+**Actores**
 
 
-Funcionario DGT
-Radar
-SGBD
+-  Funcionario DGT
 
+-  Radar
 
-CASOS DE USO
+-  SGBD
+
+**Casos de uso**
 
 
 Apertura de Expediente.
