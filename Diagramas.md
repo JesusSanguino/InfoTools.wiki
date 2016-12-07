@@ -3,5 +3,5 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 Iteración 1: Apertura de Expediente
 
 Análisis
-![Imagen]()
+![](https://www.dropbox.com/scl/fi/kh4er2yf7n3rakv5q47nn?oref=wn&sm=1)
 
