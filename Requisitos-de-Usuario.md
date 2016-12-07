@@ -1,9 +1,9 @@
 Los requisitos identificados son los siguientes:
 
-- Comprobar el expediente.
-- Busca propietario.
+- Apertura de Expediente.
+- Buscar propietario.
 - Realizar sanción.
-- Verificar si la sanción a sido pagada.
+- Verificar si la sanción ha sido pagada.
 - Actualizar datos.
 - Controlar radar.
 
@@ -21,19 +21,25 @@ SGBD
 CASOS DE USO
 
 
-Comprobar expediente(funcionario DGT).
-
+Apertura de Expediente.
 -  EL sistema debe de dar posibilidad a la apertura de un expediente, con los datos que llegan del radar ( la matrícula del vehículo, la velocidad a la que circula, la velocidad máxima permitida y la localización del radar).
 
 
-Creación de Expediente(Radar).
+Buscar propietario.
+-  El personal autorizado de la DGT debe de poder buscar al propietario de un vehículo a través de su matrícula.
 
+Realizar sanción.
 
+-  Con la información generada por el radar , si la velocidad a la que circula es mayor a la velocidad permitida, se sanciona al conductor con una cifra económica (dependerá de cuánto sea el exceso de la velocidad) y con la correspondiente resta de puntos.
 
-Realizar sanción(Funcionario DGT).
+Verificar si la sanción ha sido pagada.
 
-Verificar si la sanción a sido pagada ( Funcionario DGT).
+-  El sistema debe de comprobar que la sanción impuesta al conductor ha sido pagada y verificar que los puntos hayan sido restados correctamente al conductor.
 
-Actualizar Datos( Funcionario DGT).
+Actualizar datos.
+ 
+- El personal autorizado podrá cambiar el propietario de un vehículo.
 
-Controlar radar( Funcionario DGT).
+Controlar radar.
+
+-  El personal autorizado podrá apagar y encender un determinado radar.
