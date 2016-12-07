@@ -207,5 +207,41 @@ Jesús Miguel Sanguino Sánchez.
 
 Enlace al acta de la reunion--->https://drive.google.com/open?id=1rguSc9PlDBf5H1LtvVRTVzVLhIFLlIVXKrE9toeVfec
 
+# **Acta de Reunión del día 29/11/2016**
+
+
+La reunión comienza a las 16:00 horas del 29/11/2016, en la [Biblioteca General de Ciudad Real]. Dicha reunión está compuesta por los siguientes miembros: 
+
+
+**Asistentes:**
+Javier Martín Moreno.
+Carlos Sobrino Pérez.
+Jesús Miguel Sanguino Sánchez.
+Javier Ruíz Mora.
+
+
+**Revision de los acuerdos Tomados**
+
+1) En el anterior acta no asignamos tareas ni fijamos una fecha para la próxima reunión ya que no sabíamos cuando podríamos volver a reunirnos debido al período de exámenes.
+
+**Decisiones Tomadas:**
+
+1) Hemos estado tomando las últimas decisiones para finalizar el proyecto, Comprobando que funciona la implementación realizada.
+
+2) Revisando que en gitHub estuvieran subidos los 5 commits.
+
+3) Planteamos distintas ideas para hacer el commit 6. (Controlar Radar).
+
+**Reparto de Tareas**
+
+-Diagrama de clases de análisis de controlar radar.-> Se encargarán Javier Ruiz y Javier Martín.
+-Diagrama de clases de diseño de controlar radar.-> Se encargará Javier Martín.
+-Implementación de controlar radar.-> Se encargarán Carlos Sobrino y Jesús  Sanguino    	     
+-Modificación página web.-> Se encargará Javier Ruiz.
+-Actualización de la wiki.-> Se encargará Jesús Sanguino.
+
+Enlace al acta de la reunion---> https://drive.google.com/open?id=1fU-LhnBtwgegD6ypnKfnce8Y7uDpyrVTtkBdXw0vyCY
+
+
 
 
