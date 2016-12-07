@@ -1,3 +1,15 @@
-#Replanificación 8/11/2016
+#Replanificación 08/11/2016
 
-Hemos decidido modificar la planificación de nuestro proyecto debido a un aplazamiento en la entrega, Esta será una tarea que tiene que realizar Jesús Miguel Sanguino Sánchez para la próxima reunión.
+Hemos decidido modificar la planificación de nuestro proyecto debido a un aplazamiento en la entrega. La nueva planificación se encuentra en el siguiente enlace; https://drive.google.com/open?id=0B-MHMCklWq86Zng2djFnN0tVZ3M
+
+#Replanificación 11/11/2016
+
+Nos hemos retractado en nuestra decisión de crear el login, debido a su complicación ya que no fuimos capaces de encontrar un servidor ldap gratuito. Por ello hemos realizado una nueva planificación sin contar con la iteración crear login. La nueva planificación se encuentra en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfAb0RSUHhDeWxIeE0
+
+#Replanificación 25/11/2016
+
+Hemos decidido modificar la planificación de nuestro proyecto debido a un aplazamiento en la entrega. La nueva planificación se encuentra en el siguiente enlace; https://drive.google.com/open?id=0BwMcv63X3f2vcFB2SmpyZDJtRm8
+
+#Replanificación 07/12/2016
+
+Después de ir a tutoría con ismael el dia 05/12/2016 nos hemos dado cuenta de que tenemos que hacer la implementación con modulos, ya que lo estabamos haciendo sin modulos, por ello hemos decidido hacer una nueva planificación, la cual se puede encontrar en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfAME5KYlpkTjFOWEE
