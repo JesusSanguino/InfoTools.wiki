@@ -42,7 +42,9 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
+
 ![](https://lh4.googleusercontent.com/hzq9hMlDyZTYUTXymlSZ4Spv2sy5lrJuQkPIRQ527RX8q20O3b0t-ceOcPlifQiCrchphpcB6E2nry8=w1280-h894)
+
 
 Cuando tenemos un expediente a creado anteriormente, el funcionario hace una petición a la interfaz para generar una sanción, esta petición es enviada una clases que controla dicha petición, además de  crear la sancion la inserta en la BBDD. 
 
