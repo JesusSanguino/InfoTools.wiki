@@ -118,7 +118,8 @@ En este diagrama vemos que el Funcionario DGT, interacciona con la interfaz la c
 
 -  **Diseño**
 
-![](https://drive.google.com/file/d/0B-MHMCklWq86QXlRNkZIQ2F0WlE/view?usp=sharing)
+![](https://lh5.googleusercontent.com/6LzPy7AlPwsrKaYscGm2os8fl1TKCsbWCo2v70qPFLDHewTwPav2SmfWcFSi4AeoYf21bff--3gK7ZM=w1366-h638-rw)
+
 
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
