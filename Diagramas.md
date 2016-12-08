@@ -31,6 +31,7 @@ Este diagrama esta formado por un actor persona que interacciona con una interfa
 -  **Diseño**
 
 ![](https://lh5.googleusercontent.com/ukkzoczPep_pCRRi0c_yyw4jTiQO1EfWch57Jv5Bd7pswNHAdtvahQW8kujrxFVTdgJRBSNvT4uD-Qk=w1280-h894-rw)
+
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación, con la inserción de la búsqueda del Propietario.
 
@@ -48,4 +49,11 @@ Cuando tenemos un expediente a creado anteriormente, el funcionario hace una pet
 -  **Diseño**
 
 ![](https://lh3.googleusercontent.com/8KJcka_kNndXHzxmEc2LdkcFsJX5XcUXnHc9Bj14Q3XO-dkUQIHjld6ul7Jo-YOqmhoOiCJVvA4_6t0=w1280-h894-rw)
+
+Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
+-   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación con la nueva petición implementada.
+
+-   En el paquete Dominio, tenemos la clase sanción, la cual controlara todas las acciones necesarias para crear dicha sanción.
+
+-   En el paquete persistencia contendrá el agente, el cual tendrá las consultas insertar y devolver sanción.  
 
