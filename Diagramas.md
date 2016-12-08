@@ -48,7 +48,7 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -  **Análisis**
 
 
-![](https://lh4.googleusercontent.com/_Mcfl3cUg2aRsrZeWC_omzfEubzS8LpOMLvOvsl0DBsFddPFOEJJZ3NlcUCM2b-MHM8-Pdw8GkizOdc=w1280-h894)
+![](https://lh3.googleusercontent.com/79Y80UfRTPugDEr8G1GDXQ3MvekC-zYBM1HTohmWBbzu9KZi-T3Yng4xsrfhgHRo1q34JSgBBam-gkQ=w1366-h638)
 
 
 Cuando tenemos un expediente a creado anteriormente, el funcionario hace una petición a la interfaz para generar una sanción, esta petición es enviada una clases que controla dicha petición, además de  crear la sancion la inserta en la BBDD. 
@@ -56,7 +56,7 @@ Cuando tenemos un expediente a creado anteriormente, el funcionario hace una pet
 -  **Diseño**
 
 
-![](https://lh3.googleusercontent.com/8KJcka_kNndXHzxmEc2LdkcFsJX5XcUXnHc9Bj14Q3XO-dkUQIHjld6ul7Jo-YOqmhoOiCJVvA4_6t0=w1280-h894-rw)
+![](https://lh4.googleusercontent.com/QAEIJOKQDbHxFyqRMeFXJTQfia73cWrmjOtiJCN1MgIrv-CZjuibDoGNQl25q6D2XF5kQfbgwaCQXYU=w1366-h638-rw)
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación con la nueva petición implementada.
@@ -67,13 +67,15 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 ##Iteración 4: Verificar Pago de la Sanción
 
-![](https://lh6.googleusercontent.com/24oPEAFZ3JPImZxNYyPBKBF1aUWeYiLhq3wZU4CO1AwesSzsRFfJpSdYD46DA3wuliq4we_Kdz-Md9s=w1280-h894)
+-  **Análisis**
+
+![](https://lh3.googleusercontent.com/WVcvrhwELfZFcpLtYnSDKFcTgv-ZPCsEQy1S36Tbee-s3laydinhbEHX70bKqCkJHhqvQRncvAKNNno=w1366-h638)
 
 Un funcionario de la  DGT, hace una petición a la interfaz, esta la manda a control de la sanción y a través de una consulta a la  BBDD, obtenemos si se ha pagado o no. 
 
 -  **Diseño**
 
-![](https://lh6.googleusercontent.com/cfOLqonoRGGDzFvFFcdj8MbfMSp4cYR37_RUID8qt01D5cdUiC1J-KcOFAgQ48ALjyK8FeY5YlAnc7Q=w1280-h894-rw)
+![](https://lh4.googleusercontent.com/4rGmYZP2mhNTJR1Q9kEZqOiG4Q3bLcEniLfg4mUczSQXJ_91xjJ6MPE_ZDjfLmMua5ynnLrmjcEcnqM=w1366-h638-rw)
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación con la nueva petición implementada.
@@ -87,14 +89,14 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
-![](https://lh3.googleusercontent.com/HSGSg9fsYtCMCnLRCidAPmFM2_MTPlLUQjysANiph3wqyOa3O_DIFZccKmV-alNOWhLTIwjGyXI3vBI=w1280-h894)
+![](https://lh3.googleusercontent.com/GvZrb66xhL4CcAdnbmUZy5C6S4-0_2BSG5iAobZQ4Uo151LAuBHKt04opm-O7FilnfDT6K9gBNr5MHA=w1366-h638)
 
 
 El funcionario de la DGT manda las diferentes peticiones para modificar datos (añadir,borrar, actualizar) ,las peticiones son  gestionadas por un gestor que realizara la petición  del elemento que se quiera actualizar (tanto propietario como vehículo), esta actualización se realiza en la BBDD.
 
 -  **Diseño**
 
-![](https://lh5.googleusercontent.com/b-m3EVti5pxywkETm21NaQ2WwrWWCe-h6Oi6Wt-jUUmef585PF81MfhK2EIQnxPQ8XC1zXLCkcg0RCA=w1280-h894-rw)
+![](https://lh4.googleusercontent.com/m3OtN1knpafesG9prYfX__pWTplvrvEkjWR1nPS368IaqK1dXWZIeBDrjSq4uE4rVuQHWysYAFT02FE=w1366-h638-rw)
 
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
@@ -110,13 +112,13 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
-![](https://lh4.googleusercontent.com/lSUiYP1LMkHLpcXVS-Ap9J7SgFI5J6OzTIvD2KzROQ-N5-GtcPLt4Ln5hS4MFRuG9dHGs1G9OIcHruI=w1280-h894)
+![](https://lh3.googleusercontent.com/oGsJZ2GoFffXbPVyXODZ1Y3_qfDKmcwvcpzOT-70lpWVsVcAjGESw3WsHd-gReKGm-Eh1c_NOTAv0TE=w1366-h638)
 
 En este diagrama vemos que el Funcionario DGT, interacciona con la interfaz la cual tendrá la petición de encendido y apagado del radar, si selecciona que el radar se encuentre encendido  generará fotos,que serán gestionadas por la clase de control radar_foto que creara expedientes.  
 
 -  **Diseño**
 
-![](https://lh3.googleusercontent.com/CRr8H-MBOk0EeISAob171xXKNmE8LjyYQu7SqzYB54m1UWo6lUWXfZUnZev_nqESEiSO9mMeNtOjk44=w1280-h894-rw)
+![](https://drive.google.com/file/d/0B-MHMCklWq86QXlRNkZIQ2F0WlE/view?usp=sharing)
 
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
