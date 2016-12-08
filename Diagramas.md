@@ -78,4 +78,26 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -   En el paquete persistencia contendrá el agente, el cual tendrá la consulta que devolverá un booleano true si se ha pagado la sanción y false si no se ha pagado
 
+##Iteración 5: Actualizar datos
+
+-  **Análisis**
+
+
+![](https://lh3.googleusercontent.com/lPlOoXkeLLxDFOWMsZC_yqe8sw74td9rXWDFlQJUZV6Urh5VQF7KwKVquuxR8uHr9drlDkFpP0doPeA=w1280-h894)
+
+El funcionario de la DGT manda las diferentes peticiones para modificar datos (añadir,borrar, actualizar) ,las peticiones son  gestionadas por un gestor que realizara la petición  del elemento que se quiera actualizar (tanto propietario como vehículo), esta actualización se realiza en la BBDD.
+
+-  **Diseño**
+
+![](https://lh5.googleusercontent.com/oHEwqI-yjD-YYOjZtaaHjBKrPSIePvM1AX37zXZTUDFzEbA3ltu186Na2AL0rZBAtG5mgAOCP5f3owI=w1280-h894-rw)
+
+
+Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
+
+-   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación con la nueva petición implementada.
+
+-   En el paquete Dominio, disponemos de la clase Propietario y vehículo, con los cuales crearemos los objetos que fueran necesarios, además de un gestor el cual gestionaremos las distintas peticiones. 
+
+-   En el paquete persistencia contendrá el agente, el cual tendrá la consultas de inserción, modificación y borrado de un  elemento de la BBDD, tanto de un vehículo como de un propietario.
+
 
