@@ -22,6 +22,7 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
+
 ![](https://lh3.googleusercontent.com/z25ZNextXAF5-yAOy8E552VCaWLaWxACLVHd--9j3gnAsgyTURq2jQ3UPBauIiB8eEMrmbkUIcjMotU=w1280-h894)
 
 Este diagrama esta formado por un actor persona que interacciona con una interfaz, en la cual pide la búsqueda de un propietario a partir de una matrícula, esa petición se gestiona en  una clase que controla la petición, esa petición hace que se busque en la BBDD y devuelva un propietario y cree un objeto Propietario.  
