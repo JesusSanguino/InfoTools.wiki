@@ -101,3 +101,6 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete persistencia contendrá el agente, el cual tendrá la consultas de inserción, modificación y borrado de un  elemento de la BBDD, tanto de un vehículo como de un propietario.
 
 
+##Iteración 6: Controlar Radar
+
+
