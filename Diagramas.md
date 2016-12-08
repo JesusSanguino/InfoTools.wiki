@@ -103,4 +103,21 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 ##Iteración 6: Controlar Radar
 
+-  **Análisis**
 
+![](https://lh4.googleusercontent.com/lSUiYP1LMkHLpcXVS-Ap9J7SgFI5J6OzTIvD2KzROQ-N5-GtcPLt4Ln5hS4MFRuG9dHGs1G9OIcHruI=w1280-h894)
+
+En este diagrama vemos que el Funcionario DGT, interacciona con la interfaz la cual tendrá la petición de encendido y apagado del radar, si selecciona que el radar se encuentre encendido  generará fotos,que serán gestionadas por la clase de control radar_foto que creara expedientes.  
+
+-  **Diseño**
+
+![](https://lh3.googleusercontent.com/CRr8H-MBOk0EeISAob171xXKNmE8LjyYQu7SqzYB54m1UWo6lUWXfZUnZev_nqESEiSO9mMeNtOjk44=w1280-h894-rw)
+
+
+Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
+
+-   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación con la nueva petición implementada.
+
+-   En el paquete Dominio, tenemos la clase Expediente, con la cual crearemos objetos expediente, una clase Radar_Foto que crear los expedientes, y por ultimo un gestor el cual tendremos las peticiones necesarias que necesita esta iteración .
+
+-   En el paquete persistencia contendrá el agente, el cual tendrá las consultas las consultas necesarias que necesite el gestor.
