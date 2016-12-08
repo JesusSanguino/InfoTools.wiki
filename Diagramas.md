@@ -13,8 +13,8 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 ![](https://lh6.googleusercontent.com/-llWJyPlhILXBwGwIS4iZnjXf5hiYs3kkOHPEEak6jtlV1aZa3KFieRIIy4KU8H8R9obvp_7tlF5wRc=w1280-h894-rw)
 
 Está compuesto por los 3 paquetes(Presentación, Dominio y Persistencia).
-En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación.
+-      En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación.
 
 -      En el paquete Dominio, tenemos las clases Vehículo, Propietario y sanción que son necesarios para poder crear un               Expediente y la clase radar en la cual se creara el Expediente.
-     - En el paquete persistencia contendrá el agente, el cual por ahora conectara a la BBDD y nos devolverá un propietario.  
+-      En el paquete persistencia contendrá el agente, el cual por ahora conectara a la BBDD y nos devolverá un propietario.  
     
