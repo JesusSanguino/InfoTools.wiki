@@ -82,8 +82,8 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
-
 ![](https://lh3.googleusercontent.com/lPlOoXkeLLxDFOWMsZC_yqe8sw74td9rXWDFlQJUZV6Urh5VQF7KwKVquuxR8uHr9drlDkFpP0doPeA=w1280-h894)
+
 
 El funcionario de la DGT manda las diferentes peticiones para modificar datos (añadir,borrar, actualizar) ,las peticiones son  gestionadas por un gestor que realizara la petición  del elemento que se quiera actualizar (tanto propietario como vehículo), esta actualización se realiza en la BBDD.
 
