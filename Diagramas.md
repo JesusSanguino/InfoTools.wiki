@@ -12,9 +12,20 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 
 ![](https://lh6.googleusercontent.com/-llWJyPlhILXBwGwIS4iZnjXf5hiYs3kkOHPEEak6jtlV1aZa3KFieRIIy4KU8H8R9obvp_7tlF5wRc=w1280-h894-rw)
 
-Está compuesto por los 3 paquetes(Presentación, Dominio y Persistencia).
+Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación.
 
 -   En el paquete Dominio, tenemos las clases Vehículo, Propietario y sanción que son necesarios para poder crear un               Expediente y la clase radar en la cual se creara el Expediente.
 -   En el paquete persistencia contendrá el agente, el cual por ahora conectara a la BBDD y nos devolverá un propietario.  
     
+##Iteración 2: Buscar Propietario
+
+-  **Análisis**
+
+![](https://lh3.googleusercontent.com/z25ZNextXAF5-yAOy8E552VCaWLaWxACLVHd--9j3gnAsgyTURq2jQ3UPBauIiB8eEMrmbkUIcjMotU=w1280-h894)
+
+Este diagrama esta formado por un actor persona que interacciona con una interfaz, en la cual pide la búsqueda de un propietario a partir de una matrícula, esa petición se gestiona en  una clase que controla la petición, esa petición hace que se busque en la BBDD y devuelva un propietario y cree un objeto Propietario.  
+
+
+
+
