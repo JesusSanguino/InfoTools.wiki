@@ -89,7 +89,7 @@ El funcionario de la DGT manda las diferentes peticiones para modificar datos (a
 
 -  **Diseño**
 
-![](https://lh5.googleusercontent.com/oHEwqI-yjD-YYOjZtaaHjBKrPSIePvM1AX37zXZTUDFzEbA3ltu186Na2AL0rZBAtG5mgAOCP5f3owI=w1280-h894-rw)
+![](https://lh5.googleusercontent.com/b-m3EVti5pxywkETm21NaQ2WwrWWCe-h6Oi6Wt-jUUmef585PF81MfhK2EIQnxPQ8XC1zXLCkcg0RCA=w1280-h894-rw)
 
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
