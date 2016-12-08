@@ -60,3 +60,22 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -   En el paquete persistencia contendrá el agente, el cual tendrá las consultas insertar y devolver sanción.  
 
+##Iteración 4: Verificar Pago de la Sanción
+
+![](https://lh6.googleusercontent.com/24oPEAFZ3JPImZxNYyPBKBF1aUWeYiLhq3wZU4CO1AwesSzsRFfJpSdYD46DA3wuliq4we_Kdz-Md9s=w1280-h894)
+
+Un funcionario de la  DGT, hace una petición a la interfaz, esta la manda a control de la sanción y a través de una consulta a la  BBDD, obtenemos si se ha pagado o no. 
+
+-  **Diseño**
+
+![](https://lh6.googleusercontent.com/cfOLqonoRGGDzFvFFcdj8MbfMSp4cYR37_RUID8qt01D5cdUiC1J-KcOFAgQ48ALjyK8FeY5YlAnc7Q=w1280-h894-rw)
+
+Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
+-   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación con la nueva petición implementada.
+
+-   En el paquete Dominio, tenemos la clase sanción, la cual nos manda a un  gestor en el que comprobamos si se ha pagado la sanción.
+
+
+-   En el paquete persistencia contendrá el agente, el cual tendrá la consulta que devolverá un booleano true si se ha pagado la sanción y false si no se ha pagado
+
+
