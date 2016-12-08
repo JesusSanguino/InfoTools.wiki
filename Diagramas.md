@@ -29,8 +29,7 @@ Este diagrama esta formado por un actor persona que interacciona con una interfa
 
 -  **Diseño**
 
-![](https://lh4.googleusercontent.com/i6sIPk1HV4e_AwaugO2PCCxOKe1QEaVsmaNgNShVsavPOde5a3MnTwmm8z9wI5tDQHJEoX4pZr6mMR8=w1280-h894)
-
+![](https://lh5.googleusercontent.com/ukkzoczPep_pCRRi0c_yyw4jTiQO1EfWch57Jv5Bd7pswNHAdtvahQW8kujrxFVTdgJRBSNvT4uD-Qk=w1280-h894-rw)
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación, con la inserción de la búsqueda del Propietario.
 
