@@ -13,3 +13,7 @@ Hemos decidido modificar la planificación de nuestro proyecto debido a un aplaz
 #Replanificación 07/12/2016
 
 Después de ir a tutoría con ismael el dia 05/12/2016 nos hemos dado cuenta de que tenemos que hacer la implementación con modulos, ya que lo estabamos haciendo sin modulos, por ello hemos decidido hacer una nueva planificación, la cual se puede encontrar en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfAME5KYlpkTjFOWEE
+
+#Subida Imagen 
+
+Hemos subido la imagen "BuscarPropietarioDiseño" a la carpeta de diseños de google drive (en la carpeta iteración 2) ya que nos hemos dado cuenta que faltaba, no se ha modificado dicho diagrama, solo hemos obtenido una captura de la parte de diseño. La imagen se puede encontrar en el siguiente enlace: https://drive.google.com/open?id=0Bwrf0LKkaXfAWHRRZGtTWTJXbEU
