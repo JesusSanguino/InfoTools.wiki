@@ -48,6 +48,7 @@ Cuando tenemos un expediente a creado anteriormente, el funcionario hace una pet
 
 -  **Diseño**
 
+
 ![](https://lh3.googleusercontent.com/8KJcka_kNndXHzxmEc2LdkcFsJX5XcUXnHc9Bj14Q3XO-dkUQIHjld6ul7Jo-YOqmhoOiCJVvA4_6t0=w1280-h894-rw)
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
