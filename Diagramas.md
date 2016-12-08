@@ -6,3 +6,4 @@ Iteración 1: Apertura de Expediente
 
 ![](https://lh5.googleusercontent.com/Id_jFfFiV6AqiJlATNKwaYGqduiXBqv6pJhyHcJeclhOeUcZQuGpoPeCohDRMV1uqiajNEsWp837exE=w1280-h894)
 
+   Como podemos ver en la imagen anterior hay un actor radar que genera una foto, esa foto es pasada a la clase control crear expediente,  en la cual se genera un expediente, a partir de unos datos de la BBDD y por ultimo se inserta el expediente en la BBDD.
