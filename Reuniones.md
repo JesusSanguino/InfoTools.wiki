@@ -244,4 +244,36 @@ Enlace al acta de la reunion---> https://drive.google.com/open?id=1fU-LhnBtwgegD
 
 
 
+# **Acta de Reunión del día 6/12/2016**
+
+
+La reunión comienza a las 16:00 horas del 06/12/2016, en la [Casa de Javier Ruiz Mora]. Dicha reunión está compuesta por los siguientes miembros: 
+
+
+**Asistentes:**
+Javier Martín Moreno.
+Carlos Sobrino Pérez.
+Jesús Miguel Sanguino Sánchez.
+Javier Ruíz Mora.
+
+
+**Revision de los acuerdos Tomados**
+
+1) Se han cumplido todos los acuerdos asignados en la reunion del dia 29/11/2016.
+
+**Decisiones Tomadas:**
+
+1) Después de ir a tutoría con Ismael, nos hemos dado cuenta de que nuestras implementaciones no tenemos  modulos por ello tenemos que realizar la implementación con módulos maven de cada implementación.
+
+
+**Reparto de Tareas**
+
+-Como debemos realizar la entrega del proyecto el 09/12/2016, la tarea para el grupo en global será modificar o añadir lo necesario para finalizar el proyecto, es decir, la creación de módulos en maven. 
+
+-Modificación de la wiki se encargará Jesús Sanguino Sánchez.
+
+-Realizar la evaluación de madurez y mostrarla en la página. Se encargará Javier Ruíz Mora
+
+
+Enlace al acta de la reunion---> https://drive.google.com/open?id=0B1ESgpozDvKRT0NDWTlnNEhHcGc
 
