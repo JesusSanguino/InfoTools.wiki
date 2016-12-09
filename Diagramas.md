@@ -13,6 +13,7 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 
 -  **Diseño**
 
+![](https://fotos.subefotos.com/1167ffac865ed7ebb256ff321e8e86aeo.jpg)
 
 
 
