@@ -4,7 +4,8 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 
 -  **Análisis**
 
- <img src="https://lh4.googleusercontent.com/LItWD-WzV-NK4qn4_0MFkIzxoW78Xb-qAfwbgKcy_QVhaZvgFCEfx-JlQahpjBwth9V4hJQyu1EX9-w=w1349-h611"/>
+![](http://subefotos.com/ver/?262d32b3e89ab6b2a689fea466606b4bo.jpg)
+
 
 
 
@@ -12,7 +13,7 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 
 -  **Diseño**
 
- <img src="https://lh4.googleusercontent.com/LItWD-WzV-NK4qn4_0MFkIzxoW78Xb-qAfwbgKcy_QVhaZvgFCEfx-JlQahpjBwth9V4hJQyu1EX9-w=w1349-h611"/>
+
 
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
