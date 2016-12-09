@@ -12,9 +12,8 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 
 -  **Diseño**
 
+ <img src="https://lh4.googleusercontent.com/LItWD-WzV-NK4qn4_0MFkIzxoW78Xb-qAfwbgKcy_QVhaZvgFCEfx-JlQahpjBwth9V4hJQyu1EX9-w=w1349-h611"/>
 
-
-![](https://lh3.googleusercontent.com/8hLsKElyIEbRtshj6s6hPA9MNixXbsh9_MHQAkS5UgWAx6TSxPU1_m0Jb9Sc-EuYS7gj0q96qqL6eOw=w1349-h611-rw)
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación.
