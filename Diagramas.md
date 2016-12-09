@@ -48,7 +48,7 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -  **Análisis**
 
 
-![](https://lh3.googleusercontent.com/79Y80UfRTPugDEr8G1GDXQ3MvekC-zYBM1HTohmWBbzu9KZi-T3Yng4xsrfhgHRo1q34JSgBBam-gkQ=w1366-h638)
+![](https://fotos.subefotos.com/69813a4b6ebc3d546e9aa617858c9d7eo.jpg)
 
 
 Cuando tenemos un expediente a creado anteriormente, el funcionario hace una petición a la interfaz para generar una sanción, esta petición es enviada una clases que controla dicha petición, además de  crear la sancion la inserta en la BBDD. 
@@ -56,7 +56,7 @@ Cuando tenemos un expediente a creado anteriormente, el funcionario hace una pet
 -  **Diseño**
 
 
-![](https://lh4.googleusercontent.com/QAEIJOKQDbHxFyqRMeFXJTQfia73cWrmjOtiJCN1MgIrv-CZjuibDoGNQl25q6D2XF5kQfbgwaCQXYU=w1366-h638-rw)
+![](https://fotos.subefotos.com/3fa0b96e3ef25733bb61d58bb900bd00o.jpg)
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación con la nueva petición implementada.
