@@ -69,13 +69,13 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
-![](https://lh3.googleusercontent.com/WVcvrhwELfZFcpLtYnSDKFcTgv-ZPCsEQy1S36Tbee-s3laydinhbEHX70bKqCkJHhqvQRncvAKNNno=w1366-h638)
+![](https://fotos.subefotos.com/c789aab562d73b37579fcfeec9e31435o.jpg)
 
 Un funcionario de la  DGT, hace una petición a la interfaz, esta la manda a control de la sanción y a través de una consulta a la  BBDD, obtenemos si se ha pagado o no. 
 
 -  **Diseño**
 
-![](https://lh4.googleusercontent.com/4rGmYZP2mhNTJR1Q9kEZqOiG4Q3bLcEniLfg4mUczSQXJ_91xjJ6MPE_ZDjfLmMua5ynnLrmjcEcnqM=w1366-h638-rw)
+![](https://fotos.subefotos.com/4431d5609d628aa5bac2a376e35e1c26o.jpg)
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación con la nueva petición implementada.
@@ -89,14 +89,14 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
-![](https://lh3.googleusercontent.com/GvZrb66xhL4CcAdnbmUZy5C6S4-0_2BSG5iAobZQ4Uo151LAuBHKt04opm-O7FilnfDT6K9gBNr5MHA=w1366-h638)
+![](https://fotos.subefotos.com/a46aa953d39df52a2a08df9908fd33efo.jpg)
 
 
 El funcionario de la DGT manda las diferentes peticiones para modificar datos (añadir,borrar, actualizar) ,las peticiones son  gestionadas por un gestor que realizara la petición  del elemento que se quiera actualizar (tanto propietario como vehículo), esta actualización se realiza en la BBDD.
 
 -  **Diseño**
 
-![](https://lh4.googleusercontent.com/m3OtN1knpafesG9prYfX__pWTplvrvEkjWR1nPS368IaqK1dXWZIeBDrjSq4uE4rVuQHWysYAFT02FE=w1366-h638-rw)
+![](https://fotos.subefotos.com/30aa7c9435a5f61e02ae02fcc663f918o.jpg)
 
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
@@ -112,13 +112,13 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
-![](https://lh3.googleusercontent.com/oGsJZ2GoFffXbPVyXODZ1Y3_qfDKmcwvcpzOT-70lpWVsVcAjGESw3WsHd-gReKGm-Eh1c_NOTAv0TE=w1366-h638)
+![](https://fotos.subefotos.com/a77a90940b464f0d876161388156e880o.jpg)
 
 En este diagrama vemos que el Funcionario DGT, interacciona con la interfaz la cual tendrá la petición de encendido y apagado del radar, si selecciona que el radar se encuentre encendido  generará fotos,que serán gestionadas por la clase de control radar_foto que creara expedientes.  
 
 -  **Diseño**
 
-![](https://lh5.googleusercontent.com/6LzPy7AlPwsrKaYscGm2os8fl1TKCsbWCo2v70qPFLDHewTwPav2SmfWcFSi4AeoYf21bff--3gK7ZM=w1366-h638-rw)
+![](https://fotos.subefotos.com/b2f7aa032f8779ba4661cf0af3b35167o.jpg)
 
 
 
