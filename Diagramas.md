@@ -27,7 +27,7 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
-![](https://lh5.googleusercontent.com/MgQKz2wnAQ381SVBHadRsEkHyLk23jdmDT3GAR5FYUHdYuGfomHUzsMjIukMB8GA-fdz9Ikjwsm7vV0=w1349-h611)
+![](https://fotos.subefotos.com/d8f0b1dbfc19517e0c06cc801c5c6952o.jpg)
 
 
 
@@ -35,7 +35,7 @@ Este diagrama esta formado por un actor persona que interacciona con una interfa
 
 -  **Diseño**
 
-![](https://lh4.googleusercontent.com/jDSQy5TwnLHlaK3ztiGuhAXLmHgtIhoe5zKVUbFMXj2p2V6Ijdz-Ncxp7VRq3F5aK1-3x87scxAAWD8=w1366-h638-rw)
+![](https://fotos.subefotos.com/b2449dd383dcb95c20f7711d3b727257o.jpg)
 
 Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 -   En el paquete presentación contiene  la interfaz la cual veremos en nuestra Aplicación, con la inserción de la búsqueda del Propietario.
