@@ -4,7 +4,7 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 
 -  **Análisis**
 
-![](http://subefotos.com/ver/?262d32b3e89ab6b2a689fea466606b4bo.jpg)
+![](https://fotos.subefotos.com/262d32b3e89ab6b2a689fea466606b4bo.jpg)
 
 
 
