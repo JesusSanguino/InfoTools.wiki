@@ -4,8 +4,7 @@ Los diagramas se pueden consultar en el siguiente enlace: https://drive.google.c
 
 -  **Análisis**
 
-
-![](https://lh4.googleusercontent.com/LItWD-WzV-NK4qn4_0MFkIzxoW78Xb-qAfwbgKcy_QVhaZvgFCEfx-JlQahpjBwth9V4hJQyu1EX9-w=w1349-h611)
+ <img src="https://lh4.googleusercontent.com/LItWD-WzV-NK4qn4_0MFkIzxoW78Xb-qAfwbgKcy_QVhaZvgFCEfx-JlQahpjBwth9V4hJQyu1EX9-w=w1349-h611"/>
 
 
 
