@@ -27,7 +27,7 @@ Está compuesto por 3 paquetes(Presentación, Dominio y Persistencia).
 
 -  **Análisis**
 
-![](https://lh4.googleusercontent.com/6mkr8Z-WEqNCpQ2620q23g-S3W9yBqvKgx9FyVniVZO-uIAGdmJDHkAFLLC2UVJxXp0OraaY1e6AlMw=w1366-h638-rw)
+![](https://lh5.googleusercontent.com/MgQKz2wnAQ381SVBHadRsEkHyLk23jdmDT3GAR5FYUHdYuGfomHUzsMjIukMB8GA-fdz9Ikjwsm7vV0=w1349-h611)
 
 
 
